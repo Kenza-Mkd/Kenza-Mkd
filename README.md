@@ -17,7 +17,7 @@
 I am a **Computer Science Student** passionate about transforming raw data into actionable insights and optimizing workflows through automation.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
+<!--### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)-->
       
 ## 🔭 My current projects
 
